@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧊 tesser.astro
+<img src="public/assets/logo-animated.svg" alt="tesser.astro Animated Logo" width="680" />
 
 > **Interactive 3D Rubik's Cube Studio (`2×2`, `3×3`, `4×4`) with silky slice-dragging physics, live Lo-Fi radio, procedural nature soundscapes, custom themes, and interactive lessons.**
 
