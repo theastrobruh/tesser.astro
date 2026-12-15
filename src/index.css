@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #0b0d13;
+    color: #f4f4f5;
+    touch-action: none;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Optical prism sheen & gentle emblem rotation inspired by Polycarbonate */
+@keyframes logo-emblem-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes logo-optical-sheen {
+  0%,
+  55% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -120% 0;
+  }
+}
+
+.logo-emblem-loop {
+  animation: logo-emblem-spin 16s linear infinite;
+}
+
+.logo-sheen-dark {
+  background-image: linear-gradient(
+    110deg,
+    #f4f4f5 0%,
+    #f4f4f5 38%,
+    #ffffff 48%,
+    #f5c98c 52%,
+    #f4f4f5 62%,
+    #f4f4f5 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: logo-optical-sheen 6.5s ease-in-out infinite;
+}
+
+.logo-sheen-light {
+  background-image: linear-gradient(
+    110deg,
+    #18181b 0%,
+    #18181b 38%,
+    #52525b 48%,
+    #d97706 52%,
+    #18181b 62%,
+    #18181b 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: logo-optical-sheen 6.5s ease-in-out infinite;
+}
+
+/* Subtle hairline range slider */
+input[type='range'].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.25);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #f5c98c;
+  border: 2px solid #0c0f17;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+input[type='range'].studio-slider::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #f5c98c;
+  border: 2px solid #0c0f17;
+  cursor: pointer;
+}
+
+/* Subtle thin scrollbar for side studio panels */
+.studio-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.32);
+  border-radius: 9999px;
+}

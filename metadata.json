@@ -1,0 +1,6 @@
+{
+  "name": "Kubo — Cubo Rubik Cozy 3D",
+  "description": "Un juego interactivo y relajante en 3D para resolver Cubos Rubik con música Lo-Fi, sonidos de naturaleza y fondos personalizables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
